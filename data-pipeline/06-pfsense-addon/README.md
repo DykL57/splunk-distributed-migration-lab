@@ -20,6 +20,10 @@ migration project (DHCP and gateway events labelled `pfsense:firewall`).
 | `src_interface`, `dest_interface` | Empty | Firewall interface, by direction |
 | `transport` | `unknown` for IGMP, `options` for some IPv6 | A value for every event |
 
+The result in the CIM Network Traffic data model:
+
+![CIM Network Traffic validation search showing complete pfSense fields](screenshots/06-after-cim-network-traffic.png)
+
 ## How it works
 
 | Tier | Part of the add-on it uses |
