@@ -49,6 +49,8 @@ configs/
   idx01/            Indexer apps: base, license peer, indexes (volume), receiver, network inputs
   search-head/      SH-local apps: forward-to-indexer, LDAP/LDAPS auth
   deployment-apps/  Pushed to UFs: forwarder outputs, Windows inputs, Perfmon, DC inputs
+data-pipeline/
+  06-pfsense-addon/ pfSense Add-on: parsing, field extraction, CIM mapping, handover
 docs/
   findings.md       25 real-world findings (F1-F25) with impact and fix
   troubleshooting.md  Step-by-step diagnosis of the AD login failure
