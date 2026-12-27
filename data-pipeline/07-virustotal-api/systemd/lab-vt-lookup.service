@@ -1,0 +1,14 @@
+[Unit]
+Description=Lab - VirusTotal lookups for hashes seen in Splunk
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=svc_vt
+Group=svc_vt
+ExecStart=/usr/bin/python3 -I /usr/local/bin/vt_lookup.py
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/lab_vt
